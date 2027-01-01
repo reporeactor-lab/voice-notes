@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Personal data (notes, encrypted diary and vault/auth keys, generated task files)
+data/
+*.diary
+vault.json
+auth.json
+*.jsonl
+*.log
+
+# Python
+.venv/
+.venv-mac/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

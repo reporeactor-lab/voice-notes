@@ -1,0 +1,15 @@
+# Both systems
+sounddevice
+groq
+google-genai
+openai
+python-dotenv
+cryptography
+qrcode
+# Windows
+edge-tts; sys_platform == "win32"
+playsound==1.2.2; sys_platform == "win32"
+keyboard; sys_platform == "win32"
+winotify; sys_platform == "win32"
+# macOS
+pyobjc-framework-Cocoa; sys_platform == "darwin"
