@@ -6,6 +6,14 @@ Voice Notes runs in the background. It transcribes speech with Groq Whisper, cle
 
 [Setup](#setup) · [Hotkeys](#hotkeys) · [Usage](#usage) · [Privacy](#privacy) · [Troubleshooting](#troubleshooting) · [How it works](IMPLEMENTATION.md)
 
+![The dashboard, showing voice notes tidied into bullets, to-dos and tags](docs/dashboard-notes.png)
+
+It also pulls out tasks and drafts messages for you to review. Nothing is sent automatically.
+
+![Tasks with priorities and due dates, next to a drafted email](docs/dashboard-tasks.png)
+
+*Screenshots show sample notes.*
+
 ## Features
 
 - **Capture**: speech or typed text is saved at once as a plain transcript, then cleaned up in the background into bullets, todos and hashtags.
@@ -141,6 +149,7 @@ voice-notes/
 ├── requirements.txt      packages for the hotkey app
 ├── requirements-local.txt  extra packages for local offline mode
 ├── IMPLEMENTATION.md     detailed how it works, tech stack and APIs
+├── docs/                 screenshots
 ├── .env.example          copy to .env and add your keys
 ├── src/                  application code
 │   ├── app.py            hotkey app: recording, transcription, routing
